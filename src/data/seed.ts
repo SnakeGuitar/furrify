@@ -42,15 +42,15 @@ export function seedState(): DemoState {
         references: [
           {
             id: 'ref-101',
-            title: 'Lobo de niebla',
-            image: '/talleres/bruma.webp',
-            note: 'Paleta turquesa y marfil, expresión toony.',
+            title: 'Lobo rosa',
+            image: '/imagenes/bruma-rosa.jpeg',
+            note: 'Paleta rosa, negra y blanca, expresión toony.',
           },
           {
             id: 'ref-101b',
-            title: 'Estudio de expresión',
-            image: '/portfolio/cobalto.svg',
-            note: 'Silueta de orejas y flequillo.',
+            title: 'Estudio de perfil',
+            image: '/imagenes/bruma-rosa-detalle.jpeg',
+            note: 'Perfil, orejas y flequillo de la cabeza rosa.',
           },
         ],
         budget: { amount: 24000, currency: 'MXN' },
@@ -70,13 +70,13 @@ export function seedState(): DemoState {
         productType: 'Cabeza de fursuit',
         title: 'Zorro de papel',
         description:
-          'Quiero una cabeza de zorro con orejas grandes y flequillo largo. La paleta principal es crema y naranja quemado, con detalles verde salvia.',
+          'Quiero una cabeza de zorro con orejas grandes y flequillo largo. La paleta principal es castaña con acentos magenta y azul.',
         references: [
           {
             id: 'ref-102',
-            title: 'Zorro de otoño',
-            image: '/talleres/lumbre.webp',
-            note: 'Naranja quemado y crema.',
+            title: 'Cánido de invierno',
+            image: '/imagenes/lumbre-canido.jpeg',
+            note: 'Pelaje castaño con acentos magenta y azul.',
           },
         ],
         budget: { amount: 15000, currency: 'MXN' },
@@ -100,9 +100,9 @@ export function seedState(): DemoState {
         references: [
           {
             id: 'ref-103',
-            title: 'Estudio de brasa',
-            image: '/portfolio/tinta.svg',
-            note: 'Textura pictórica y paleta terrosa.',
+            title: 'Cena de domingo',
+            image: '/imagenes/tinta-diner.jpeg',
+            note: 'Línea expresiva y color para una escena de personaje.',
           },
         ],
         budget: { amount: 180, currency: 'USD' },

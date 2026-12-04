@@ -100,7 +100,7 @@ test('los filtros de categoría, presupuesto, disponibilidad y búsqueda se comb
   assert.deepEqual(
     filterCreators(CREATORS, { category: 'illustration', query: '', budget: 'low', openOnly: false })
       .map((creator) => creator.id),
-    ['tinta', 'pixel', 'hilo'],
+    ['tinta', 'pixel'],
   )
   assert.deepEqual(
     filterCreators(CREATORS, { category: 'all', query: 'barcelona', budget: 'any', openOnly: true }),

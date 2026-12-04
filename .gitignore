@@ -4,3 +4,6 @@ dist/
 
 # Local deliverable snapshot (built app, screenshots, ZIP)
 /prototipos/
+
+# User-provided source bundle (optimized copies live in public/imagenes)
+/Imágenes Furrify.zip

@@ -91,7 +91,7 @@ try {
   await page.getByLabel('Descripción del encargo').fill(
     'Parcial de lobo con orejas móviles, pelaje turquesa y referencias adjuntas para demostrar el flujo.',
   )
-  await page.getByRole('button', { name: /Lobo de niebla/ }).click()
+  await page.getByRole('button', { name: /Lobo rosa/ }).click()
   await page.locator('input[type="number"]').fill('9000')
   await page.getByLabel('Fecha deseada').fill('2027-06-15')
   await page.getByLabel('País', { exact: true }).fill('México')

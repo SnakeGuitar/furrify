@@ -8,18 +8,18 @@ import { Icon } from '../components/Icon'
 const categories: { key: Category; image: string; copy: string }[] = [
   {
     key: 'fursuit',
-    image: '/talleres/bruma.webp',
+    image: '/imagenes/lumbre-canido.jpeg',
     copy: 'Trajes, parciales, cabezas, patas y accesorios.',
   },
   {
     key: 'cosplay',
-    image: '/portfolio/kitsune.svg',
-    copy: 'Vestuario, máscaras, armaduras y utilería.',
+    image: '/imagenes/kitsune-verde.jpeg',
+    copy: 'Vestuario, personajes, máscaras y utilería.',
   },
   {
     key: 'illustration',
-    image: '/portfolio/tinta.svg',
-    copy: 'Retratos, reference sheets y arte digital.',
+    image: '/imagenes/tinta-diner.jpeg',
+    copy: 'Escenas, retratos, reference sheets y arte digital.',
   },
 ]
 
