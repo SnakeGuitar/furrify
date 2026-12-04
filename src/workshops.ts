@@ -29,9 +29,9 @@ const entries: Entry[] = [
       'Personajes de colores cálidos, mejillas redondas y expresiones que se leen desde el otro lado de una convención.',
     work: {
       published: true,
-      image: '/talleres/lumbre.webp',
-      title: 'Zorro de otoño',
-      alt: 'Fursuit de zorro en tonos ámbar y crema',
+      image: '/imagenes/lumbre-canido.jpeg',
+      title: 'Cánido de invierno',
+      alt: 'Fursuit completo marrón con acentos magenta y azul',
     },
   },
   {
@@ -47,9 +47,9 @@ const entries: Entry[] = [
       'Patas acolchadas y colas hechas a mano. El taller combina pelo de distintos largos con almohadillas de tela suave.',
     work: {
       published: true,
-      image: '/talleres/musgo.webp',
-      title: 'Patas de bosque',
-      alt: 'Par de patas de fursuit en verde salvia y crema',
+      image: '/imagenes/musgo-pata.jpeg',
+      title: 'Pata de hielo',
+      alt: 'Pata de fursuit blanca con almohadillas azules',
     },
   },
   {
@@ -65,9 +65,9 @@ const entries: Entry[] = [
       'Parciales felinos con paletas violetas, orejas grandes y siluetas inspiradas en personajes de animación.',
     work: {
       published: true,
-      image: '/talleres/orbita.webp',
-      title: 'Felino lunar',
-      alt: 'Personaje felino de fursuit en tonos lila y violeta',
+      image: '/imagenes/orbita-calico.jpeg',
+      title: 'Gato calicó',
+      alt: 'Fursuit de gato calicó naranja, negro y blanco',
     },
   },
   {
@@ -82,9 +82,9 @@ const entries: Entry[] = [
     description: 'Cabezas de fursuit con miradas expresivas, orejas móviles y acabados hechos a mano.',
     work: {
       published: true,
-      image: '/talleres/bruma.webp',
-      title: 'Lobo de niebla',
-      alt: 'Cabeza de fursuit canino con pelaje turquesa y marfil',
+      image: '/imagenes/bruma-rosa.jpeg',
+      title: 'Lobo rosa',
+      alt: 'Cabeza de fursuit de lobo rosa, blanco y negro',
     },
   },
 ]
