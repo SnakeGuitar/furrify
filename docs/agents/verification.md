@@ -15,7 +15,7 @@ Each ignored `.evidence/<date-uuid>/` directory contains `result.json`, `summary
 | blocked | A recognized prerequisite was missing or the command could not start. The browser check uses code 78 for missing dependencies. |
 | not_run | The stage is pending or its prerequisite build failed. |
 
-A successful browser test saves `seleccion.png` and `events.json`. A failure with an open browser context saves `failure.zip` and, if the page is available, `failure.png`. Open the trace with `npx playwright show-trace path/failure.zip`. Assertions determine the outcome. The screenshot supports human inspection. The verifier returns the first available unsuccessful exit code.
+A successful browser test saves numbered screenshots from `01-explorar.png` to `15-expediente-movil.png`, plus `events.json`. The journey covers working filters, a saved profile, request validation, role switching, quote issuance, acceptance, simulated payment, completion, admin shortlisting, creator review, the FUR-101/FUR-000/FUR-503 lookup scenarios, demo reset and responsive checks. A failure with an open browser context saves `failure.zip` and, if the page is available, `failure.png`. Open the trace with `npx playwright show-trace path/failure.zip`. Assertions determine the outcome. The screenshots support human inspection. The verifier returns the first available unsuccessful exit code.
 
 A future GitHub CI job can install the dependencies and run the same verification command. For documentation-only work, report link, ID, translation and consistency checks. Application checks remain not_run by scope.
 

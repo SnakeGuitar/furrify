@@ -3,7 +3,11 @@
 [English](overview.md) · Español
 
 ## Estado actual
-React, TypeScript y Vite muestran una selección ficticia. `src/main.tsx` gestiona interfaz y estados, `src/catalog.ts` normaliza códigos y devuelve fixtures asíncronos y `src/events.ts` emite eventos locales. Solo existe persistencia en memoria. Los scripts actuales verifican tipos, dominio, compilación y navegador. Los códigos de demo no son credenciales.
+React, TypeScript y Vite sirven un prototipo local de alta fidelidad del marketplace. El directorio contiene diez creadores ficticios entre fursuits, cosplay e ilustración. La búsqueda, la categoría, el presupuesto aproximado y la disponibilidad se filtran en cliente. El comprador guarda perfiles, envía un brief validado con referencias locales y sigue un encargo demostrativo desde la cotización hasta el pago simulado y la finalización.
+
+El código se divide en módulos pequeños que pueden migrar a la API objetivo. `src/domain/models.ts` define Creator, CommissionRequest, Quote, Order, PaymentSimulation y OrderEvent. `src/domain/rules.ts` contiene funciones puras de dinero, vigencia, filtros y estados. `src/data/creators.ts` y `src/data/seed.ts` aportan datos ficticios. `src/adapters/storage.ts` aísla la persistencia tras `StateAdapter` y `LocalStorageAdapter`. `src/services/demoService.ts` coordina comandos, bloquea aceptaciones y pagos duplicados y registra eventos del encargo. `src/state/DemoContext.tsx` conecta el servicio con React. `src/views/` contiene Explorar, perfil del creador, formulario, encargos del comprador, expediente, panel del creador, administración y consulta por código.
+
+Los archivos originales `src/catalog.ts`, `src/workshops.ts`, `src/buyer.ts` y el adaptador de eventos de consulta permanecen en el árbol y conservan los escenarios FUR-101, FUR-000 y FUR-503. La demo sigue representando a un comprador ficticio y usa un selector de rol simulado. No es autenticación. Los cambios persisten en localStorage bajo `furrify.demo.v2`; ninguna solicitud, pago o perfil sale del navegador.
 
 ## Contexto y contenedores objetivo
 El comprador consulta y solicita, el personal revisa y vincula y el maker autoriza su exposición. El objetivo transaccional incluye aceptación de cotización, pedidos, pagos, devoluciones e incidencias. Comprador y maker siguen siendo contrapartes de fabricación.

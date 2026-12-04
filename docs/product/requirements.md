@@ -10,7 +10,11 @@ Furrify helps adult buyers find independent workshops for fursuits and accessori
 
 The transactional version adds quotes, orders, payments and refunds to the existing information, request, review, selection, profile and contact journey. RN-001 through RN-018 constrain these capabilities. Illustration commissions, social networking and the operations excluded by RN-011 are outside scope.
 
-The current prototype only looks up two fictional workshops using local codes, with empty, error and invalid states. The full functional version remains proposed. “Implemented” describes inspected code. “Verified” requires evidence from a specific execution, which this documentation review does not produce.
+The local prototype includes a fictional workshop feed with workshop or city search, specialty and availability filters, favorites and a buyer dashboard. Buyers can create sample requests, view their status and open a manually curated example with reasons. Saving or expressing interest in a workshop does not publish a recommendation. Real access control, authorization and transactional workflows remain pending.
+
+## Demonstration extension (not production approval)
+
+The 2026 demonstration prototype widens the fictional catalogue to include cosplay, costume and props, and illustration and digital art alongside fursuits and accessories. It also demonstrates a local quote, acceptance, order, simulated payment and completion journey with fictional data. This extension exists to show commercial value and interaction quality; it does not approve a production scope change, does not confirm any commercial policy and does not mark RF-014–RF-023 or the production nonfunctional requirements as implemented. The rules, priorities and pending decisions in this document remain authoritative. Furrify facilitates contracting and does not manufacture products. Manufacturing, delivery guarantees, logistics, chat and real payments remain outside the prototype.
 
 ## Glossary
 

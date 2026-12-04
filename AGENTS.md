@@ -3,7 +3,7 @@
 English · [Español](AGENTS.es.md)
 
 Furrify connects adult buyers with independent fursuit and accessory makers.
-Current code only displays a local fictional shortlist.
+The local prototype includes a fictional workshop feed, a buyer dashboard and manual shortlist lookup.
 
 ## Sources
 - [Human documentation index](docs/README.md).
