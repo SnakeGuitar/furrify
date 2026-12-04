@@ -1,0 +1,225 @@
+import { DEMO_BUYER, type DemoState, type OrderEvent } from '../domain/models.ts'
+import { commissionSplit } from '../domain/rules.ts'
+import { CREATORS } from './creators.ts'
+
+const quote101Amount = { amount: 22000, currency: 'MXN' as const }
+const split101 = commissionSplit(quote101Amount)
+const quote103Amount = { amount: 180, currency: 'USD' as const }
+const split103 = commissionSplit(quote103Amount)
+
+const event = (
+  id: string,
+  orderId: string,
+  requestId: string,
+  type: OrderEvent['type'],
+  title: string,
+  detail: string,
+  actor: OrderEvent['actor'],
+  createdAt: string,
+): OrderEvent => ({ id, orderId, requestId, type, title, detail, actor, createdAt })
+
+export function seedState(): DemoState {
+  return {
+    version: 2,
+    role: 'buyer',
+    actingCreatorId: 'bruma',
+    savedCreatorIds: ['musgo', 'tinta'],
+    ownerOverrides: {},
+    nextFolio: 104,
+    recommendations: [],
+    requests: [
+      {
+        id: 'FUR-101',
+        createdAt: '2026-10-02T17:20:00.000Z',
+        buyerId: DEMO_BUYER.id,
+        buyerName: DEMO_BUYER.name,
+        creatorId: 'bruma',
+        category: 'fursuit',
+        productType: 'Parcial canino',
+        title: 'Mi lobo de niebla',
+        description:
+          'Busco un parcial de lobo turquesa con orejas móviles, mejillas amplias y una expresión amable. Quiero que combine con una cola frondosa y patas a juego. Referencia principal: Bruma.',
+        references: [
+          {
+            id: 'ref-101',
+            title: 'Lobo de niebla',
+            image: '/talleres/bruma.webp',
+            note: 'Paleta turquesa y marfil, expresión toony.',
+          },
+          {
+            id: 'ref-101b',
+            title: 'Estudio de expresión',
+            image: '/portfolio/cobalto.svg',
+            note: 'Silueta de orejas y flequillo.',
+          },
+        ],
+        budget: { amount: 24000, currency: 'MXN' },
+        deadline: '2027-02-15',
+        country: 'México',
+        language: 'Español',
+        adultConfirmed: true,
+        status: 'accepted',
+      },
+      {
+        id: 'FUR-102',
+        createdAt: '2026-12-01T15:10:00.000Z',
+        buyerId: 'buyer-nico',
+        buyerName: 'Nico Ferrer',
+        creatorId: 'bruma',
+        category: 'fursuit',
+        productType: 'Cabeza de fursuit',
+        title: 'Zorro de papel',
+        description:
+          'Quiero una cabeza de zorro con orejas grandes y flequillo largo. La paleta principal es crema y naranja quemado, con detalles verde salvia.',
+        references: [
+          {
+            id: 'ref-102',
+            title: 'Zorro de otoño',
+            image: '/talleres/lumbre.webp',
+            note: 'Naranja quemado y crema.',
+          },
+        ],
+        budget: { amount: 15000, currency: 'MXN' },
+        deadline: '2027-04-20',
+        country: 'México',
+        language: 'Español',
+        adultConfirmed: true,
+        status: 'submitted',
+      },
+      {
+        id: 'FUR-103',
+        createdAt: '2026-08-10T18:00:00.000Z',
+        buyerId: DEMO_BUYER.id,
+        buyerName: DEMO_BUYER.name,
+        creatorId: 'tinta',
+        category: 'illustration',
+        productType: 'Retrato de personaje',
+        title: 'Retrato de Thistle',
+        description:
+          'Retrato de mi personaje Thistle, un felino de pelaje terroso, para usar como imagen de perfil. Fondo sencillo y expresión serena.',
+        references: [
+          {
+            id: 'ref-103',
+            title: 'Estudio de brasa',
+            image: '/portfolio/tinta.svg',
+            note: 'Textura pictórica y paleta terrosa.',
+          },
+        ],
+        budget: { amount: 180, currency: 'USD' },
+        deadline: '2026-09-10',
+        country: 'México',
+        language: 'Español',
+        adultConfirmed: true,
+        status: 'accepted',
+      },
+    ],
+    quotes: [
+      {
+        id: 'quote-101-a',
+        requestId: 'FUR-101',
+        creatorId: 'bruma',
+        revision: 1,
+        scope:
+          'Parcial canino: cabeza con orejas móviles, manos y cola. Incluye forro interior y ojos de resina. No incluye patas.',
+        amount: quote101Amount,
+        leadTimeDays: 84,
+        terms:
+          'Anticipo del 50% al aceptar. Saldo antes del envío. Dos rondas de ajustes sobre el diseño aprobado. Envío nacional incluido.',
+        revisions: 2,
+        validUntil: '2026-10-20T23:59:59.000Z',
+        status: 'accepted',
+        createdAt: '2026-10-05T16:00:00.000Z',
+        decidedAt: '2026-10-06T19:30:00.000Z',
+      },
+      {
+        id: 'quote-103-a',
+        requestId: 'FUR-103',
+        creatorId: 'tinta',
+        revision: 1,
+        scope: 'Retrato digital a color con fondo simple, entrega en PNG a 3000 px.',
+        amount: quote103Amount,
+        leadTimeDays: 14,
+        terms: 'Uso personal. Dos cambios menores en la fase de boceto. Entrega por correo.',
+        revisions: 2,
+        validUntil: '2026-08-20T23:59:59.000Z',
+        status: 'accepted',
+        createdAt: '2026-08-12T15:00:00.000Z',
+        decidedAt: '2026-08-13T12:00:00.000Z',
+      },
+    ],
+    orders: [
+      {
+        id: 'ord-101',
+        folio: 'FUR-101',
+        requestId: 'FUR-101',
+        quoteId: 'quote-101-a',
+        buyerId: DEMO_BUYER.id,
+        buyerName: DEMO_BUYER.name,
+        creatorId: 'bruma',
+        amount: quote101Amount,
+        commission: split101.commission,
+        creatorNet: split101.creatorNet,
+        createdAt: '2026-10-06T19:31:00.000Z',
+        updatedAt: '2026-10-08T09:00:00.000Z',
+        status: 'in_progress',
+      },
+      {
+        id: 'ord-103',
+        folio: 'FUR-103',
+        requestId: 'FUR-103',
+        quoteId: 'quote-103-a',
+        buyerId: DEMO_BUYER.id,
+        buyerName: DEMO_BUYER.name,
+        creatorId: 'tinta',
+        amount: quote103Amount,
+        commission: split103.commission,
+        creatorNet: split103.creatorNet,
+        createdAt: '2026-08-13T12:01:00.000Z',
+        updatedAt: '2026-09-04T17:00:00.000Z',
+        status: 'completed',
+      },
+    ],
+    payments: [
+      {
+        id: 'pay-101',
+        orderId: 'ord-101',
+        amount: quote101Amount,
+        commission: split101.commission,
+        creatorNet: split101.creatorNet,
+        status: 'succeeded',
+        simulatedAt: '2026-10-06T19:45:00.000Z',
+        reference: 'SIM-FUR-101-01',
+      },
+      {
+        id: 'pay-103',
+        orderId: 'ord-103',
+        amount: quote103Amount,
+        commission: split103.commission,
+        creatorNet: split103.creatorNet,
+        status: 'succeeded',
+        simulatedAt: '2026-08-13T12:10:00.000Z',
+        reference: 'SIM-FUR-103-01',
+      },
+    ],
+    events: [
+      event('ev-101-1', 'ord-101', 'FUR-101', 'request.created', 'Solicitud enviada', 'Ari Vega describe un parcial canino para Taller Bruma.', 'buyer', '2026-10-02T17:20:00.000Z'),
+      event('ev-101-2', 'ord-101', 'FUR-101', 'quote.issued', 'Cotización emitida', 'Taller Bruma propone un parcial canino por 22,000 MXN.', 'creator', '2026-10-05T16:00:00.000Z'),
+      event('ev-101-3', 'ord-101', 'FUR-101', 'quote.accepted', 'Cotización aceptada', 'Ari Vega acepta la revisión 1 y sus condiciones.', 'buyer', '2026-10-06T19:30:00.000Z'),
+      event('ev-101-4', 'ord-101', 'FUR-101', 'order.created', 'Expediente creado', 'Se conserva una copia de los términos aceptados.', 'system', '2026-10-06T19:31:00.000Z'),
+      event('ev-101-5', 'ord-101', 'FUR-101', 'payment.pending', 'Pendiente de pago', 'El encargo espera la simulación de pago del comprador.', 'system', '2026-10-06T19:31:00.000Z'),
+      event('ev-101-6', 'ord-101', 'FUR-101', 'payment.simulated', 'Pago simulado confirmado', 'Se simularon 22,000 MXN. Comisión de ejemplo: 1,100 MXN.', 'buyer', '2026-10-06T19:45:00.000Z'),
+      event('ev-101-7', 'ord-101', 'FUR-101', 'order.in_progress', 'Trabajo iniciado', 'Taller Bruma comenzó la producción del parcial.', 'creator', '2026-10-08T09:00:00.000Z'),
+      event('ev-102-1', 'ord-102', 'FUR-102', 'request.created', 'Solicitud recibida', 'Nico Ferrer solicita una cabeza de zorro a Taller Bruma.', 'buyer', '2026-12-01T15:10:00.000Z'),
+      event('ev-103-1', 'ord-103', 'FUR-103', 'request.created', 'Solicitud enviada', 'Ari Vega solicita un retrato a Tinta Salvaje.', 'buyer', '2026-08-10T18:00:00.000Z'),
+      event('ev-103-2', 'ord-103', 'FUR-103', 'quote.issued', 'Cotización emitida', 'Tinta Salvaje propone un retrato por 180 USD.', 'creator', '2026-08-12T15:00:00.000Z'),
+      event('ev-103-3', 'ord-103', 'FUR-103', 'quote.accepted', 'Cotización aceptada', 'Ari Vega acepta la revisión 1.', 'buyer', '2026-08-13T12:00:00.000Z'),
+      event('ev-103-4', 'ord-103', 'FUR-103', 'order.created', 'Expediente creado', 'Se conserva una copia de los términos aceptados.', 'system', '2026-08-13T12:01:00.000Z'),
+      event('ev-103-5', 'ord-103', 'FUR-103', 'payment.pending', 'Pendiente de pago', 'El encargo espera la simulación de pago.', 'system', '2026-08-13T12:01:00.000Z'),
+      event('ev-103-6', 'ord-103', 'FUR-103', 'payment.simulated', 'Pago simulado confirmado', 'Se simularon 180 USD. Comisión de ejemplo: 9 USD.', 'buyer', '2026-08-13T12:10:00.000Z'),
+      event('ev-103-7', 'ord-103', 'FUR-103', 'order.in_progress', 'Trabajo iniciado', 'Tinta Salvaje comenzó el retrato.', 'creator', '2026-08-15T10:00:00.000Z'),
+      event('ev-103-8', 'ord-103', 'FUR-103', 'order.completed', 'Encargo completado', 'Entrega final aprobada por el comprador.', 'creator', '2026-09-04T17:00:00.000Z'),
+    ],
+  }
+}
+
+export const SEED_CREATORS = CREATORS

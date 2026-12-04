@@ -2,10 +2,11 @@
 
 [English](acceptance-criteria.md) · Español
 
-Los [requisitos](requirements.es.md) son la fuente autoritativa. “Propuesto” indica pendiente de implementación, “implementado” indica código inspeccionado y “verificado” exige una ejecución identificada. Esta tarea solo revisa documentación. No renueva evidencia histórica.
+Los [requisitos](requirements.es.md) son la fuente autoritativa. “Propuesto” indica pendiente de implementación, “implementado” indica código inspeccionado y “verificado” exige una ejecución identificada. La evidencia de cada ejecución se genera con `npm run verify`.
 
 | RN | RF / RNF | Módulo responsable | Método de aceptación | Estado |
 |---|---|---|---|---|
+| RN-001–003, RN-005 | RF-002/005/006/009, RNF-007 | Demo de comprador | Filtrar feed, guardar perfil, crear solicitud ficticia, recargar el panel y consultar motivos en móvil y escritorio | Prototipo local implementado |
 | RN-001, RN-002 | RF-002, RNF-003/004 | Requests, Access | Edad según política, validación de campos y acceso cruzado rechazado | Propuesto |
 | RN-003 | RF-006/013, RNF-004 | Makers | Revocar obra y comprobar que desaparece | Propuesto |
 | RN-004–006 | RF-004/011, RNF-005 | Matching, Makers | Publicación atómica, límite tres y revisión de elegibilidad | Propuesto |

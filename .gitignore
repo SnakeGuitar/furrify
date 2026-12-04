@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .evidence/
+
+# Local deliverable snapshot (built app, screenshots, ZIP)
+/prototipos/

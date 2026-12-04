@@ -10,7 +10,11 @@ Furrify ayuda a compradores adultos a encontrar talleres independientes para fur
 
 La versión transaccional añade cotizaciones, pedidos, pagos y devoluciones al recorrido anterior de explicación, solicitudes, revisión, selección, perfiles y contacto. Las reglas RN-001 a RN-018 delimitan esas capacidades. Quedan fuera comisiones de ilustración, redes sociales y las operaciones excluidas por RN-011.
 
-El prototipo actual solo consulta dos talleres ficticios mediante códigos locales, con estados vacío, error e inválido. La primera versión funcional completa sigue propuesta. “Implementado” describe código inspeccionado. “Verificado” requiere evidencia de una ejecución concreta, que esta revisión documental no genera.
+El prototipo local incluye un feed de perfiles ficticios con búsqueda por taller o ciudad, filtros por especialidad y agenda, favoritos y un panel de comprador. Permite crear solicitudes de prueba, consultar su estado y abrir una selección manual de ejemplo con motivos. Guardar o indicar un taller de interés no publica recomendaciones. El acceso real, los permisos reales y el proceso transaccional siguen pendientes.
+
+## Ampliación de demostración (no aprobación de producción)
+
+El prototipo demostrativo de 2026 amplía el catálogo ficticio con cosplay, vestuario y utilería, e ilustración y arte digital, además de fursuits y accesorios. También demuestra un recorrido local de solicitud, cotización, aceptación, pedido, pago simulado y finalización con datos ficticios. Esta ampliación sirve para mostrar valor comercial y calidad de interacción; no aprueba un cambio de alcance de producción, no confirma ninguna política comercial y no marca RF-014–RF-023 ni los requisitos no funcionales de producción como implementados. Las reglas, prioridades y decisiones pendientes de este documento siguen siendo autoritativas. Furrify facilita la contratación y no fabrica productos. Fabricación, garantías de entrega, logística, chat y pagos reales quedan fuera del prototipo.
 
 ## Glosario
 

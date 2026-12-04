@@ -2,10 +2,11 @@
 
 English · [Español](acceptance-criteria.es.md)
 
-The [requirements](requirements.md) are authoritative. “Proposed” means awaiting implementation, “implemented” means inspected code and “verified” requires an identified execution. This task reviews documentation only and does not refresh historical evidence.
+The [requirements](requirements.md) are authoritative. “Proposed” means awaiting implementation, “implemented” means inspected code and “verified” requires an identified execution. Each run produces its own evidence with `npm run verify`.
 
 | RN | RF / RNF | Responsible module | Acceptance method | Status |
 |---|---|---|---|---|
+| RN-001–003, RN-005 | RF-002/005/006/009, RNF-007 | Buyer demo | Filter feed, save profile, create fictional request, reload dashboard and read reasons on mobile and desktop | Local prototype implemented |
 | RN-001, RN-002 | RF-002, RNF-003/004 | Requests, Access | Approved age policy, field validation and cross-owner rejection | Proposed |
 | RN-003 | RF-006/013, RNF-004 | Makers | Revoke a work and confirm disappearance | Proposed |
 | RN-004–006 | RF-004/011, RNF-005 | Matching, Makers | Atomic publication, three-maker limit and eligibility check | Proposed |

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img">
+  
+<defs>
+  <radialGradient id="bg-forja" cx="50%" cy="35%" r="80%">
+    <stop offset="0" stop-color="#345c4f"/>
+    <stop offset="0.55" stop-color="#14201f"/>
+    <stop offset="1" stop-color="#080d0d"/>
+  </radialGradient>
+  <linearGradient id="fur-forja" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#5d8f7d"/>
+    <stop offset="0.6" stop-color="#2c4b41"/>
+    <stop offset="1" stop-color="#080d0d"/>
+  </linearGradient>
+  <linearGradient id="cream-forja" x1="0" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#dfe9d5"/>
+    <stop offset="1" stop-color="#a7b79e"/>
+  </linearGradient>
+  <linearGradient id="accent-forja" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d9ff7a"/>
+    <stop offset="1" stop-color="#78b88f"/>
+  </linearGradient>
+  <pattern id="dots-forja" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1.6" fill="#d9ff7a" opacity=".18"/>
+  </pattern>
+  <filter id="soft-forja" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="38"/>
+  </filter>
+  <filter id="grain-forja">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".08"/></feComponentTransfer>
+  </filter>
+</defs>
+  <rect width="900" height="1200" fill="url(#bg-forja)"/>
+  <rect width="900" height="1200" fill="url(#dots-forja)"/>
+  <circle cx="720" cy="272" r="210" fill="#d9ff7a" opacity=".16" filter="url(#soft-forja)"/>
+  <circle cx="180" cy="900" r="190" fill="#5d8f7d" opacity=".18" filter="url(#soft-forja)"/>
+  <g transform="translate(0 40)">
+    
+    <path d="M300 440 Q 240 340 220 250 Q 300 270 340 330 Q 360 380 360 430Z" fill="url(#accent-forja)"/>
+    <path d="M600 440 Q 660 340 680 250 Q 600 270 560 330 Q 540 380 540 430Z" fill="url(#accent-forja)"/>
+    <path d="M290 480 Q 330 400 450 395 Q 570 400 610 480 Q 650 650 580 780 Q 520 870 450 870 Q 380 870 320 780 Q 250 650 290 480Z" fill="url(#fur-forja)"/>
+    <path d="M310 710 Q 370 800 450 820 Q 530 800 590 710 Q 570 890 450 910 Q 330 890 310 710Z" fill="url(#cream-forja)"/>
+    <path d="M300 560 Q 350 520 400 540 M500 540 Q 550 520 600 560" stroke="#16241f" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M330 650 Q 450 700 570 650" stroke="#d9ff7a" stroke-width="14" fill="none" opacity=".8"/>
+    
+  <g>
+    <ellipse cx="350" cy="580" rx="76" ry="58" fill="#0a0f0e"/>
+    <ellipse cx="550" cy="580" rx="76" ry="58" fill="#0a0f0e"/>
+    <ellipse cx="358" cy="584" rx="44" ry="48" fill="url(#accent-forja)"/>
+    <ellipse cx="542" cy="584" rx="44" ry="48" fill="url(#accent-forja)"/>
+    <ellipse cx="358" cy="586" rx="21" ry="35" fill="#080d0d"/>
+    <ellipse cx="542" cy="586" rx="21" ry="35" fill="#080d0d"/>
+    <circle cx="343" cy="564" r="12" fill="#dfe9d5"/>
+    <circle cx="527" cy="564" r="12" fill="#dfe9d5"/>
+    <circle cx="374" cy="600" r="6" fill="#dfe9d5" opacity=".7"/>
+    <circle cx="558" cy="600" r="6" fill="#dfe9d5" opacity=".7"/>
+    <path d="M276 508 Q 350 484 424 512" stroke="#080d0d" stroke-width="13" fill="none" stroke-linecap="round" opacity=".7"/>
+    <path d="M476 512 Q 550 484 624 508" stroke="#080d0d" stroke-width="13" fill="none" stroke-linecap="round" opacity=".7"/>
+  </g>
+    
+  <g>
+    <path d="M390 660 Q 450 698 450 716 Q 450 698 510 660 Q 500 770 450 786 Q 400 770 390 660Z" fill="url(#cream-forja)"/>
+    <path d="M426 696 Q 450 712 474 696 Q 472 728 450 732 Q 428 728 426 696Z" fill="#080d0d"/>
+    <path d="M450 730 V 752 M450 752 Q 428 766 412 752 M450 752 Q 472 766 488 752" stroke="#080d0d" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M422 776 Q 450 798 478 776 Q 450 764 422 776Z" fill="#e38c86"/>
+  </g>
+    <g fill="#d9ff7a">
+      <path d="M270 830 L 220 870 L 275 880Z"/><path d="M285 900 L 235 950 L 300 940Z"/>
+      <path d="M630 830 L 680 870 L 625 880Z"/><path d="M615 900 L 665 950 L 600 940Z"/>
+    </g>
+    <path d="M230 850 Q 180 980 200 1120 L 700 1120 Q 720 980 670 850 Q 570 910 450 910 Q 330 910 230 850Z" fill="url(#fur-forja)"/>
+  
+  </g>
+  <g opacity=".9">
+    <path d="M70 1050 H 190" stroke="#dfe9d5" stroke-width="2"/>
+    <text x="70" y="1090" fill="#dfe9d5" font-family="ui-monospace, monospace" font-size="20" letter-spacing="5">ARMOR CONCEPT · 02</text>
+    <text x="70" y="1130" fill="#d9ff7a" font-family="ui-monospace, monospace" font-size="15" letter-spacing="3">FICTIONAL PORTFOLIO / FURRIFY</text>
+  </g>
+  <g opacity=".55" stroke="#dfe9d5" stroke-width="2" fill="none">
+    <path d="M760 90 h70 v70 M760 160 h70"/>
+    <circle cx="795" cy="125" r="8"/>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain-forja)" opacity=".5"/>
+</svg>

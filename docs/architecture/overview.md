@@ -3,7 +3,11 @@
 English · [Español](overview.es.md)
 
 ## Current state
-React, TypeScript and Vite display a fictional shortlist. `src/main.tsx` handles UI states, `src/catalog.ts` normalizes codes and reads asynchronous fixtures, and `src/events.ts` emits local events. State lives in memory. Existing scripts check types, domain behavior, build and browser flows. Demo codes are not credentials.
+React, TypeScript and Vite serve a local high-fidelity prototype of the marketplace. The directory contains ten fictional creators across fursuits, cosplay and illustration. Search, category, approximate-budget and availability filters run in the client. Buyers can save profiles, submit a validated brief with local references, and follow a demonstration commission from quote to simulated payment and completion.
+
+The code is split into small modules that can migrate to the target API. `src/domain/models.ts` defines Creator, CommissionRequest, Quote, Order, PaymentSimulation and OrderEvent. `src/domain/rules.ts` holds pure money, expiry, filtering and state helpers. `src/data/creators.ts` and `src/data/seed.ts` provide fictional fixtures. `src/adapters/storage.ts` isolates persistence behind `StateAdapter` and `LocalStorageAdapter`. `src/services/demoService.ts` coordinates commands, guards duplicate acceptance and payment, and records order events. `src/state/DemoContext.tsx` connects the service to React. `src/views/` contains Explore, creator profile, request form, buyer orders, commission record, creator studio, admin panel and code lookup.
+
+The original `src/catalog.ts`, `src/workshops.ts`, `src/buyer.ts` and lookup event adapter remain in the tree and preserve the FUR-101, FUR-000 and FUR-503 scenarios. The demo still represents one fictional buyer and a simulated role selector. It is not authentication. Changes persist in localStorage under `furrify.demo.v2`; no request, payment or profile leaves the browser.
 
 ## Target context and containers
 Buyers browse and submit, staff review and introduce, and makers authorize their public content. The transactional target includes quote acceptance, orders, payments, refunds and incidents. Buyer and maker remain the production counterparties.

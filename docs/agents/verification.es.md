@@ -15,7 +15,7 @@ Cada carpeta ignorada `.evidence/<fecha-uuid>/` conserva `result.json`, `summary
 | blocked | Faltó un prerrequisito reconocido o no se pudo iniciar el comando. El navegador usa código 78 para dependencias ausentes. |
 | not_run | La etapa sigue pendiente o la compilación necesaria falló. |
 
-En éxito, el navegador guarda `seleccion.png` y `events.json`. Ante un fallo con contexto abierto conserva `failure.zip` y, si la página sigue disponible, `failure.png`. Abre una traza con `npx playwright show-trace ruta/failure.zip`. Las aserciones deciden el resultado. La captura sirve para inspección humana. El verificador propaga el primer código no exitoso disponible.
+En éxito, el navegador guarda capturas numeradas de `01-explorar.png` a `15-expediente-movil.png`, además de `events.json`. El recorrido cubre filtros funcionales, un perfil guardado, validación de solicitud, cambio de rol, emisión de cotización, aceptación, pago simulado, finalización, curaduría administrativa, revisión de creadores, los escenarios de consulta FUR-101/FUR-000/FUR-503, restablecimiento de la demo y comprobaciones responsive. Ante un fallo con contexto abierto conserva `failure.zip` y, si la página sigue disponible, `failure.png`. Abre una traza con `npx playwright show-trace ruta/failure.zip`. Las aserciones deciden el resultado. Las capturas sirven para inspección humana. El verificador propaga el primer código no exitoso disponible.
 
 Un futuro job de CI puede instalar dependencias y ejecutar el mismo comando integral. Para documentación sola, reportar revisión de enlaces, IDs, traducciones y coherencia. Las pruebas de aplicación quedan not_run por alcance.
 

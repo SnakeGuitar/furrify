@@ -3,7 +3,7 @@
 [English](AGENTS.md) · Español
 
 Furrify vincula compradores adultos con makers independientes de fursuits y accesorios.
-El código actual solo muestra una selección ficticia local.
+El prototipo local incluye un feed de talleres ficticios, un panel de comprador y la consulta de selecciones manuales.
 
 ## Fuentes
 - [Índice humano](docs/README.es.md).

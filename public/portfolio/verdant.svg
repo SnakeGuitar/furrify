@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img">
+  
+<defs>
+  <radialGradient id="bg-verdant" cx="50%" cy="35%" r="80%">
+    <stop offset="0" stop-color="#33663e"/>
+    <stop offset="0.55" stop-color="#131f17"/>
+    <stop offset="1" stop-color="#070d09"/>
+  </radialGradient>
+  <linearGradient id="fur-verdant" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0" stop-color="#6fa86f"/>
+    <stop offset="0.6" stop-color="#37603d"/>
+    <stop offset="1" stop-color="#070d09"/>
+  </linearGradient>
+  <linearGradient id="cream-verdant" x1="0" y1="0" x2="0.5" y2="1">
+    <stop offset="0" stop-color="#eaf5dd"/>
+    <stop offset="1" stop-color="#b3cfa2"/>
+  </linearGradient>
+  <linearGradient id="accent-verdant" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d7f26d"/>
+    <stop offset="1" stop-color="#5fa06c"/>
+  </linearGradient>
+  <pattern id="dots-verdant" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1.6" fill="#d7f26d" opacity=".18"/>
+  </pattern>
+  <filter id="soft-verdant" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="38"/>
+  </filter>
+  <filter id="grain-verdant">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".08"/></feComponentTransfer>
+  </filter>
+</defs>
+  <rect width="900" height="1200" fill="url(#bg-verdant)"/>
+  <rect width="900" height="1200" fill="url(#dots-verdant)"/>
+  <circle cx="720" cy="344" r="210" fill="#d7f26d" opacity=".16" filter="url(#soft-verdant)"/>
+  <circle cx="180" cy="900" r="190" fill="#6fa86f" opacity=".18" filter="url(#soft-verdant)"/>
+  <g transform="translate(0 40)">
+    
+    <path d="M330 470 Q 300 260 320 150 Q 370 210 390 360 Q 400 430 390 480Z" fill="url(#fur-verdant)"/>
+    <path d="M570 470 Q 600 260 580 150 Q 530 210 510 360 Q 500 430 510 480Z" fill="url(#fur-verdant)"/>
+    <path d="M338 440 Q 318 280 330 215 Q 360 265 370 420Z" fill="#efc6d0"/>
+    <path d="M562 440 Q 582 280 570 215 Q 540 265 530 420Z" fill="#efc6d0"/>
+    <path d="M280 500 Q 330 420 450 420 Q 570 420 620 500 Q 660 670 590 800 Q 520 880 450 880 Q 380 880 310 800 Q 240 670 280 500Z" fill="url(#fur-verdant)"/>
+    <path d="M310 730 Q 370 820 450 830 Q 530 820 590 730 Q 570 900 450 920 Q 330 900 310 730Z" fill="url(#cream-verdant)"/>
+    <path d="M310 470 Q 450 520 590 470" stroke="#26492c" stroke-width="18" fill="none" stroke-linecap="round"/>
+    
+  <g>
+    <ellipse cx="350" cy="590" rx="76" ry="58" fill="#07100a"/>
+    <ellipse cx="550" cy="590" rx="76" ry="58" fill="#07100a"/>
+    <ellipse cx="358" cy="594" rx="44" ry="48" fill="url(#accent-verdant)"/>
+    <ellipse cx="542" cy="594" rx="44" ry="48" fill="url(#accent-verdant)"/>
+    <ellipse cx="358" cy="596" rx="21" ry="35" fill="#070d09"/>
+    <ellipse cx="542" cy="596" rx="21" ry="35" fill="#070d09"/>
+    <circle cx="343" cy="574" r="12" fill="#eaf5dd"/>
+    <circle cx="527" cy="574" r="12" fill="#eaf5dd"/>
+    <circle cx="374" cy="610" r="6" fill="#eaf5dd" opacity=".7"/>
+    <circle cx="558" cy="610" r="6" fill="#eaf5dd" opacity=".7"/>
+    <path d="M276 518 Q 350 494 424 522" stroke="#070d09" stroke-width="13" fill="none" stroke-linecap="round" opacity=".7"/>
+    <path d="M476 522 Q 550 494 624 518" stroke="#070d09" stroke-width="13" fill="none" stroke-linecap="round" opacity=".7"/>
+  </g>
+    
+  <g>
+    <path d="M390 670 Q 450 708 450 726 Q 450 708 510 670 Q 500 780 450 796 Q 400 780 390 670Z" fill="url(#cream-verdant)"/>
+    <path d="M426 706 Q 450 722 474 706 Q 472 738 450 742 Q 428 738 426 706Z" fill="#070d09"/>
+    <path d="M450 740 V 762 M450 762 Q 428 776 412 762 M450 762 Q 472 776 488 762" stroke="#070d09" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M422 786 Q 450 808 478 786 Q 450 774 422 786Z" fill="#d8808f"/>
+  </g>
+    <path d="M230 850 Q 180 980 200 1120 L 700 1120 Q 720 980 670 850 Q 570 910 450 910 Q 330 910 230 850Z" fill="url(#fur-verdant)"/>
+  
+  </g>
+  <g opacity=".9">
+    <path d="M70 1050 H 190" stroke="#eaf5dd" stroke-width="2"/>
+    <text x="70" y="1090" fill="#eaf5dd" font-family="ui-monospace, monospace" font-size="20" letter-spacing="5">ILLUSTRATION · 08</text>
+    <text x="70" y="1130" fill="#d7f26d" font-family="ui-monospace, monospace" font-size="15" letter-spacing="3">FICTIONAL PORTFOLIO / FURRIFY</text>
+  </g>
+  <g opacity=".55" stroke="#eaf5dd" stroke-width="2" fill="none">
+    <path d="M760 90 h70 v70 M760 160 h70"/>
+    <circle cx="795" cy="125" r="8"/>
+  </g>
+  <rect width="900" height="1200" filter="url(#grain-verdant)" opacity=".5"/>
+</svg>
